@@ -13,7 +13,7 @@ const deskApp: App = {
   name: "frappe",
   logo: "/assets/helpdesk/desk/desk.png",
   title: "Desk",
-  route: "/desk/helpdesk",
+  route: "/desk",
 };
 
 interface AppsMenuOption {
